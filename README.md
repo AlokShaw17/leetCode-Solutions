@@ -54,4 +54,16 @@ Documenting my web development learning journey through practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/0206-reverse-linked-list/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
