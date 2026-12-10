@@ -18,6 +18,7 @@ Documenting my web development learning journey through practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,6 +31,7 @@ Documenting my web development learning journey through practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
