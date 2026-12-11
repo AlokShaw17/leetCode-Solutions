@@ -5,6 +5,7 @@ Documenting my web development learning journey through practice
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0856-score-of-parentheses](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/0856-score-of-parentheses/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -68,4 +69,16 @@ Documenting my web development learning journey through practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
