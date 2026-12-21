@@ -60,10 +60,12 @@ Documenting my web development learning journey through practice
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/AlokShaw17/leetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
